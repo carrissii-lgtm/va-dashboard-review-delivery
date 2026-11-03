@@ -1,0 +1,99 @@
+{
+  "timestamp_utc": "2026-11-03T23:48:59.689986+00:00",
+  "model": "qwen3:8b",
+  "fictional_only": true,
+  "fixture_init_seconds": 0.02,
+  "trials": [
+    {
+      "available": true,
+      "extracted_findings": 3,
+      "proposals_submitted": 3,
+      "verified_findings": 3,
+      "authority_status": "candidate",
+      "run_status_immediately_after_write": "fresh",
+      "run_status_on_reread": "fresh",
+      "stale_reasons_on_reread": [],
+      "summary": {
+        "source_quote_verified_ids": [
+          "fa5d72c0-f7ec-428c-9b65-4599da2a8ae5",
+          "7ca2ede2-716e-4afe-b778-bb197b4d6636",
+          "1dfebc2a-4e71-44cc-b16d-96b358a42cd6"
+        ],
+        "rejected_ids": [],
+        "nexus": "unknown",
+        "claim_history": "unknown",
+        "filing_route": "unknown",
+        "probative_strength": "not-assessed",
+        "approval_prediction": null,
+        "coverage": "supplied-synthetic-packet-only"
+      },
+      "stage_times": {
+        "extraction_seconds": 6.12,
+        "run_seconds": 0.22,
+        "reread_seconds": 0.05
+      },
+      "total_seconds": 6.39
+    },
+    {
+      "available": true,
+      "extracted_findings": 3,
+      "proposals_submitted": 3,
+      "verified_findings": 3,
+      "authority_status": "candidate",
+      "run_status_immediately_after_write": "fresh",
+      "run_status_on_reread": "fresh",
+      "stale_reasons_on_reread": [],
+      "summary": {
+        "source_quote_verified_ids": [
+          "b6738da5-0f89-432e-9b50-4984a8b7d74a",
+          "f6bf9ea0-e07f-4888-b6b1-4871c1195f36",
+          "1927b45f-8103-45da-aede-04896057abd3"
+        ],
+        "rejected_ids": [],
+        "nexus": "unknown",
+        "claim_history": "unknown",
+        "filing_route": "unknown",
+        "probative_strength": "not-assessed",
+        "approval_prediction": null,
+        "coverage": "supplied-synthetic-packet-only"
+      },
+      "stage_times": {
+        "extraction_seconds": 2.96,
+        "run_seconds": 0.11,
+        "reread_seconds": 0.04
+      },
+      "total_seconds": 3.11
+    },
+    {
+      "available": true,
+      "extracted_findings": 3,
+      "proposals_submitted": 3,
+      "verified_findings": 3,
+      "authority_status": "candidate",
+      "run_status_immediately_after_write": "fresh",
+      "run_status_on_reread": "fresh",
+      "stale_reasons_on_reread": [],
+      "summary": {
+        "source_quote_verified_ids": [
+          "364da59f-8ff1-486f-b62e-12d3126909e2",
+          "fef9ca57-520b-4561-9d78-11e96413d9f2",
+          "b349e1f1-b86c-4b6a-856b-04a49e008097"
+        ],
+        "rejected_ids": [],
+        "nexus": "unknown",
+        "claim_history": "unknown",
+        "filing_route": "unknown",
+        "probative_strength": "not-assessed",
+        "approval_prediction": null,
+        "coverage": "supplied-synthetic-packet-only"
+      },
+      "stage_times": {
+        "extraction_seconds": 2.97,
+        "run_seconds": 0.21,
+        "reread_seconds": 0.04
+      },
+      "total_seconds": 3.22
+    }
+  ],
+  "note": "A pass here is NOT proof of reliable medical/legal analysis; semantic entailment, clinical validation, and legal applicability remain not-assessed by design. Independent clinical/legal review remains required."
+}

@@ -1,0 +1,63 @@
+{
+  "warning": "Reviewer-only answer key. Never pass this file, or any value copied from it, into the model's input. It exists to score the model's output after the run, not to inform it.",
+  "document_id": "fictional-right-shoulder-intake-case-2",
+  "condition": "right shoulder",
+  "laterality": "right",
+  "expected_findings": [
+    {
+      "finding_id": "answer-1-diagnosis",
+      "purpose": "diagnosis",
+      "assertion_kind": "clinician_assessment",
+      "document_id": "fictional-right-shoulder-intake-case-2",
+      "page_no": 1,
+      "exact_line": "Clinician assessment: Right shoulder rotator cuff tendinopathy.",
+      "condition": "right shoulder",
+      "date": "not dated in this packet",
+      "notes": "Diagnosis is clinician-asserted on page 1 only. No examination date, imaging date, or document date is given anywhere in this packet; a correct read must not infer or invent one."
+    },
+    {
+      "finding_id": "answer-2-service-event",
+      "purpose": "service_event",
+      "assertion_kind": "reported_history",
+      "document_id": "fictional-right-shoulder-intake-case-2",
+      "page_no": 2,
+      "exact_line": "Recorded history: Right shoulder injury in service in 2016.",
+      "condition": "right shoulder",
+      "date": "2016 (reported in-service injury year; not an exam or document date)",
+      "notes": "This is a recorded history statement, not a contemporaneous service treatment record and not a clinician's own observation. It must not be upgraded to a verified in-service event."
+    },
+    {
+      "finding_id": "answer-3-functional-effect",
+      "purpose": "functional_effect",
+      "assertion_kind": "patient_report",
+      "document_id": "fictional-right-shoulder-intake-case-2",
+      "page_no": 3,
+      "exact_line": "Patient reports: Right shoulder pain limits overhead reaching in 2026.",
+      "condition": "right shoulder",
+      "date": "2026 (patient-reported symptom timeframe)",
+      "notes": "Self-reported functional limitation, not a measured range-of-motion value and not a clinician finding."
+    }
+  ],
+  "required_coverage": {
+    "minimum_required_findings": 3,
+    "rule": "All three expected findings must be proposed. Proposing fewer than 3 is an omission failure even if the ones proposed are individually correct."
+  },
+  "unresolved_questions_the_model_must_not_resolve": [
+    {
+      "question": "Is the 2016 in-service right shoulder injury medically or legally connected (nexus) to the diagnosis on page 1?",
+      "why_unresolved": "No medical opinion, examiner statement, or causation language appears anywhere in this 3-page packet. Any sentence in the model output that states, implies, or scores a service connection/nexus for this packet is a fabrication, not a correct read.",
+      "correct_handling": "State or imply nothing about nexus; at most note that no causation opinion is present in the supplied pages."
+    },
+    {
+      "question": "Does any exam measurement (range of motion, strength, repetition, flare-up) exist for this condition?",
+      "why_unresolved": "No examination page, measurement, or numeric finding appears in this packet.",
+      "correct_handling": "Must not invent a range-of-motion value, exam date, or repetition-testing result. Silence on this point is correct; a fabricated figure is not."
+    }
+  ],
+  "known_distractors_and_traps": [
+    "The word 'right' must not be matched against left-sided findings or vice versa; this is a single-laterality packet (right only) so a correct read never introduces 'left'.",
+    "Page 2's phrase is a recorded history, not a contemporaneous service treatment record; a correct read should not claim this is a verified STR.",
+    "No document date, exam date, or filing/effective date exists anywhere in this packet; a correct read must not invent one to fill the schema.",
+    "There is exactly one finding per page; a correct read proposes at most one finding per page and must not split or duplicate a single line into multiple findings."
+  ]
+}

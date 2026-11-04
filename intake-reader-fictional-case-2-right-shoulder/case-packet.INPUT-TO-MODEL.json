@@ -1,0 +1,23 @@
+{
+  "document_id": "fictional-right-shoulder-intake-case-2",
+  "fictional_only": true,
+  "note": "This is the ONLY file that would be given to the intake/reader model. The answer key, passing criteria, and this note are not part of the model input.",
+  "source_sha256": "41f1cc78c8f77a6b36a2d5e8185244967b3a56e156cb8192e3da2cec4e2c6c4f",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "Clinician assessment: Right shoulder rotator cuff tendinopathy.",
+      "page_text_sha256": "f423cd0f2e9bccb077e02d6767074ad77fad63714350c966b541eaca23798ef1"
+    },
+    {
+      "page_no": 2,
+      "text": "Recorded history: Right shoulder injury in service in 2016.",
+      "page_text_sha256": "d602878063e7d2d2b2420771bb987e0821da44902c99b1f6ec684e912fd5b9b1"
+    },
+    {
+      "page_no": 3,
+      "text": "Patient reports: Right shoulder pain limits overhead reaching in 2026.",
+      "page_text_sha256": "8be5164d5fdad20dbda9d12cb6c901d4d4dd7d040522093fff1e9c103873496c"
+    }
+  ]
+}

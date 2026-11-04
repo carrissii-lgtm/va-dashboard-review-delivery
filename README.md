@@ -13,4 +13,12 @@ at a specific deliverable in isolation.
 
 - [`knee-end-to-end-benchmark/`](knee-end-to-end-benchmark/) — end-to-end
   benchmark of the fictional left-knee workflow (fixture -> model
-  extraction -> verification -> authority -> staleness check).
+  extraction -> verification -> authority -> staleness check). Reviewed,
+  executed; see its README for results.
+- [`intake-reader-fictional-case-2-right-shoulder/`](intake-reader-fictional-case-2-right-shoulder/)
+  — a second fictional intake/reader case (right shoulder), roughly the
+  same difficulty as the knee benchmark, with a separate reviewer answer
+  key kept out of the model's input and explicit pass/fail criteria.
+  **Awaiting review — not yet executed against any model.** A larger,
+  deliberately conflicting multi-condition case is planned for a later
+  stage once this one clears review.
